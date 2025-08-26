@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.navbar {
+    background-color: hotpink;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+a {
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+    text-transform: capitalize;
+}
+#help{
+    margin-left: auto;
+}
+a:hover{
+    background-color: aqua;
+}
+.outer{
+    height: 500px;
+    width: 600px;
+    background-color: aqua;
+    display: flex;
+    justify-content: right;
+    align-items: end;
+}
+.inner{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}

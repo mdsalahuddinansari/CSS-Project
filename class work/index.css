@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+    height: 400px;
+    width: 100%;
+    text-align: center;
+    background-image: url("https://th.bing.com/th/id/OIP.X1dV6inSypB-6nu_JwDtkQHaEK?w=270&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+          
+    
+}
+.paragraph{
+    color: white;
+}
+.h6{
+    color: white;
+}
+.h1{
+    color: white;
+}
+.download{
+    background-color: red;
+    color: white;
+    border-radius: 25px;
+}
+.learnmore{
+    color: red;
+    border-radius: 25px;
+}
+.gallery{
+    display: flex;
+    text-align: center;
+}
